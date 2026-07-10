@@ -13,7 +13,7 @@ Requête HTTP
     │
     ▼
 routes/          → définit les URLs et branche la validation
-    │
+    │  
     ▼
 middlewares/      → validation (Joi), logs, sécurité
     │
