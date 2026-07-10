@@ -30,7 +30,7 @@ Chaque commit suit le format :
 Types utilisés dans ce projet :
 
 | Type | Usage |
-|---|---|
+|---|---|  
 | `feat` | Nouvelle fonctionnalité |
 | `fix` | Correction de bug |
 | `refactor` | Changement de code sans impact fonctionnel externe |
