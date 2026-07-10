@@ -1,5 +1,5 @@
 const taskService = require('../services/taskService');
-
+/* functions for handling task-related requests */
 function getAll(req, res, next) {
   try {
     const filters = {
