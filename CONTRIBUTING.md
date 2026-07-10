@@ -27,7 +27,7 @@ Chaque commit suit le format :
 <type>(<scope optionnel>): <description au présent, à l'impératif>
 ```
 
-Types utilisés dans ce projet :
+Types utilisés dans ce projet : update test ity ah
 
 | Type | Usage |
 |---|---|  
